@@ -1,0 +1,15 @@
+{
+  "appId": "com.shesecure.app",
+  "appName": "SheSecure",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "hostname": "she-secure-hazel.vercel.app",
+    "cleartext": false
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

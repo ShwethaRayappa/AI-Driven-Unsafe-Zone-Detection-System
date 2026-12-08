@@ -1,0 +1,15 @@
+{
+  "name": "shesecure-root",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "backend\\venv\\Scripts\\python.exe -u backend/main.py",
+    "client": "cd client && npm run dev",
+    "install-all": "npm install && cd client && npm install",
+    "sync:mobile": "cd client && npm run build && npx cap sync android",
+    "build:apk": "cd client && npm run build && npx cap sync android && cd android && powershell -Command \"$env:JAVA_HOME = 'C:\\Program Files\\Java\\jdk-23'; .\\gradlew.bat assembleDebug\" && cd ../.."
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}

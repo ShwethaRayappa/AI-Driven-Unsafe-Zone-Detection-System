@@ -1,0 +1,39 @@
+# Dependencies & Virtual Environments
+node_modules/
+**/node_modules/
+venv/
+.venv/
+backend/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment & Secret Files
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Build & Dist Outputs
+client/dist/
+client/dist-ssr/
+client/android/.gradle/
+client/android/build/
+client/android/app/build/
+client/android/local.properties
+
+# Logs & OS Files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Ignore older/debug APKs, keep final release APK
+*.apk
+!/SheSecure-final-release.apk
